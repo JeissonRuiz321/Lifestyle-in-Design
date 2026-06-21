@@ -1,0 +1,245 @@
+<!-- views/index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Lifestyle in Design- Encuentra tu Casa Ideal</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%232f5a2f'/%3E%3Cpath%20d='M16%2034%20L32%2018%20L48%2034%20V48%20H36%20V38%20H28%20V48%20H16%20Z'%20fill='%23fff'/%3E%3Ccircle%20cx='24'%20cy='42'%20r='3'%20fill='%232f5a2f'/%3E%3Ccircle%20cx='40'%20cy='42'%20r='3'%20fill='%232f5a2f'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="./css/hero.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🏠</span>
+                <span class="logo-text">Lifestyle <span class="logo-accent">in Design</span></span>
+            </div>
+            <div class="nav-buttons">
+                <a href="index-login.html" class="btn-login">Iniciar Sesión</a>
+                <a href="index-signup.html" class="btn-signup">Registrarse</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+        <!-- Fondo animado -->
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+
+        <!-- Contenido del Hero -->
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Encuentra tu 
+                    <span class="highlight-word">Casa Ideal</span>
+                    en Colombia
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Descubre las mejores propiedades en Bogotá, Medellín, Cali y más. 
+                    Tu hogar perfecto te espera.
+                </p>
+
+                <!-- Buscador rápido -->
+                <div class="search-box">
+                    <input 
+                        type="text" 
+                        class="search-input" 
+                        placeholder="Busca por ciudad, zona o precio..."
+                        id="heroSearch"
+                    >
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+
+                <!-- Botones de acción -->
+                <div class="hero-cta">
+                    <a href="index-signup.html" class="btn btn-primary">
+                        Comenzar Ahora
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="index.catalogo.html" class="btn btn-secondary">
+                        Ver Catálogo
+                        <i class="fas fa-home"></i>
+                    </a>
+                </div>
+
+                <!-- Stats -->
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">8+</span>
+                        <span class="stat-label">Propiedades</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">20+</span>
+                        <span class="stat-label">Usuarios Activos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Satisfacción</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Imagen del Hero (lado derecho) -->
+            <div class="hero-image">
+                <div class="image-card main-card">
+                    <img src="casa 1.jpg" 
+                         alt="Casa moderna" class="card-image">
+                    <div class="card-info">
+                        <h3>Casa Moderna</h3>
+                        <p>Bogotá, Colombia</p>
+                        <span class="card-price">$180,000 USD</span>
+                    </div>
+                </div>
+
+                <!-- Tarjetas flotantes -->
+                <div class="image-card floating-card card-1">
+                    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=300&h=300&fit=crop" 
+                         alt="Casa campestre" class="card-image">
+                    <div class="card-info small">
+                        <h4>Casa Campestre</h4>
+                        <p>Medellín</p>
+                    </div>
+                </div>
+
+                <div class="image-card floating-card card-2">
+                    <img src="descargar (1).jpg" 
+                         alt="Casa de lujo" class="card-image">
+                    <div class="card-info small">
+                        <h4>Casa de Lujo</h4>
+                        <p>Cartagena</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Indicador de scroll -->
+        <div class="scroll-indicator">
+            <span>Desplázate para más</span>
+            <svg class="mouse-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <circle cx="12" cy="5" r="1"></circle>
+                <path d="M5 12c0 5.523 4.477 10 10 10s10-4.477 10-10S20.523 2 15 2"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES SECTION ===== -->
+    <section class="features">
+        <div class="features-container">
+            <h2 class="section-title">¿Por qué elegirnos?</h2>
+            
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-search-location"></i>
+                    </div>
+                    <h3>Búsqueda Inteligente</h3>
+                    <p>Encuentra propiedades que coincidan exactamente con tus necesidades y presupuesto.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Transacciones Seguras</h3>
+                    <p>Protegemos tus datos con encriptación de nivel bancario y procesos verificados.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Soporte 24/7</h3>
+                    <p>Nuestro equipo está disponible para ayudarte en cualquier momento del día.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Ubicación Perfecta</h3>
+                    <p>Explora propiedades en los mejores barrios y zonas de Colombia con mapas interactivos.</p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="800">
+                    <div class="feature-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Tours Virtuales</h3>
+                    <p>Recorre propiedades desde casa con nuestras galerías de 360° y tours interactivos.</p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="1000">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Favoritos Personalizados</h3>
+                    <p>Guarda tus propiedades favoritas y recibe alertas de nuevas opciones similares.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA SECTION ===== -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>¿Listo para encontrar tu hogar?</h2>
+            <p>Únete a miles de colombianos que ya encontraron su casa ideal en OpenHauses</p>
+            <a href="index-signup.html" class="btn btn-primary btn-large">
+                Registrarse Ahora
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>OpenHauses</h4>
+                <p>La plataforma inmobiliaria moderna de Colombia</p>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces</h4>
+                <ul>
+                    <li><a href="#about">Sobre nosotros</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                    <li><a href="#terms">Términos</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 OpenHauses. Todos los derechos reservados. 🏠</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="public/js/hero.js"></script>
+
+</body>
+</html>
